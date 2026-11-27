@@ -1,1 +1,268 @@
+<html>
+ <head>
+  <title>Practice Page</title>
+  <link rel="stylesheet" href="./demo.css" />
 
+</head>
+
+<body>
+
+<!-- h1–h6, p, b, strong, em,i, u, mark, sup, sub formatting text -->
+
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+
+  <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum eos suscipit voluptatum ipsum enim inventore distinctio, autem nam natus placeat dolor magni dicta quas a adipisci. Excepturi laborum voluptas soluta, dolor obcaecati quos nihil laboriosam ullam nulla, perspiciatis, tenetur iste distinctio impedit temporibus laudantium dicta. Recusandae veniam quia voluptas commodi. Optio illum debitis sed accusantium quas quo quae recusandae eaque sit nisi eos minus quaerat vel officia beatae harum quis doloremque aut aliquam quasi repellat, excepturi pariatur? Unde ab ratione deleniti sit ullam. Quaerat labore ea vel, quis necessitatibus hic a asperiores voluptas veniam iure ipsa eveniet. In, commodi nobis!</p>
+  <b>Bold Text</b> 
+</br>
+  <strong>Strong Text</strong> 
+</br>
+  <em>Emphasized Text</em>
+  </br>
+
+  <i>Italic Text</i>
+</br>
+    <u>Underlined Text</u>
+    </br>
+    <mark>Marked Text</mark>
+    </br>
+    <p>
+        E=mc<sup>2</sup>
+    </p>
+
+    <p>
+        H<sub>2</sub>O
+    </p>
+
+    
+    <!-- absolute path  -->
+     <a href="https://www.techmahindra.com/" target="_blank">External Link</a> 
+     <br/>
+     <br/>
+     <!-- relative path -->
+     <a href="demo.html" target="_blank">Internal Link</a>
+
+     <br/>
+     
+     <br/>
+
+     <!-- media - image, audio, video -->
+     <img src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=612x612&w=0&k=20&c=A63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8="  />
+     <br/>
+
+     <br/>
+
+     <!-- youtube video  -->
+     <iframe src="https://www.youtube.com/embed/NIVH6IxApvU?si=8KDCzZxkuCcFLEqy" ></iframe>
+
+     <br/>
+      <!-- internal file video - relative path -->
+     <video width="320" height="240" controls src="/1636442499242-HTML+-+1 (1).mov" > hello</video>
+     <br/>
+     <br/>
+       <!-- internal file pdf - relative path -->
+     <iframe height="500" width="50%" src="/Statement_of_Marks_Sumit Kumar.pdf" ></iframe>
+     
+    
+
+     <ol type="i">
+        <li>Ordered List Item</li>
+        <li>Ordered List Item</li>
+         <ol type="i">
+            <li>Ordered List Item</li>
+            <li>Ordered List Item</li>
+         </ol>
+        <li>Ordered List Item</li>
+        <li>Ordered List Item</li>
+     </ol>
+
+     <ul type="square">
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+     </ul>
+
+     <ul type="circle">
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+     </ul>
+
+     <ul type="disc">
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+     </ul>
+
+     <ul type="none">
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+        <li>Unordered List Item</li>
+     </ul>
+
+
+     
+
+     <center>
+     <h1>Table</h1>
+
+     <table border="1"> 
+       <thead>
+         <tr>
+            <td>SR No.</td>
+            <td>Name</td>
+            <td>Age</td>
+            <td>Gender</td>
+            <td>Mobile</td>
+            <td>Address</td>
+         </tr>
+       </thead>
+
+       <tbody>
+
+        <tr>
+            <td>1</td>
+            <td> Abhimanyu</td>
+            <td> 25</td>
+            <td>Male</td>
+            <td>98765432332</td>
+            <td>Mumbai</td>
+        </tr>
+
+        <tr> 
+            <td>2</td>
+            <td>Rohit</td>
+            <td> 26</td>
+            <td>Male</td>
+            <td>98765432332</td>
+            <td>Delhi</td>
+        </tr>
+          <tr> 
+            <td>3</td>
+            <td>Abhay</td>
+            <td> 22</td>
+            <td>Male</td>
+            <td>98765432332</td>
+            <td>Indore</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Jyoti</td>
+            <td> 30</td>
+            <td>Female</td>
+            <td>98765432332</td>
+            <td>Chennai</td>
+        </tr>
+         
+       </tbody>
+
+     </table>
+
+     <br/>
+     <br/>
+     
+     
+    <h2>HTML FORM</h2>
+     <form>
+       <label for="name">Name</label>
+       <input type="text" id="name" placeholder="Enter your name" name="name"/>
+       <br/>
+       <label for="email">Email</label>
+       <input type="email" id="email" placeholder="Enter your email" name="email" />
+       <br />
+       <label for="password">Password</label>
+       <input type="password" id="password" placeholder="Enter your password" name="password" />
+       <br />
+       <label for="age">Age</label>
+       <input type="number" id="age" placeholder="Enter your age" name="age" />
+       <br />
+       <label for="search">Search </label>
+       <input type="search" id="search" placeholder="Search..." name="search" />
+       <br />
+        <label for="gender">Gender</label>
+        <br/>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <br/>
+        <input type="radio" id="other" name="gender" value="other" />
+        <label for="other">Other</label>
+
+        <br/>
+        <label for="hobbies">Hobbies</label>
+        <br/>
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="reading" name="hobbies" value="reading" />
+        <label for="traveling">Traveling</label>
+        <input type="checkbox" id="traveling" name="hobbies" value="traveling" />
+
+
+        <br/>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" />
+        <br/>
+
+        <label for="website_url"> Enter your website</label>
+        <input type="url" id="website_url" name="website_url" />
+
+        <br/>
+        <label for="appointment">Appointment Time</label>
+        <input type="time" id="appointment" name="appointment" />
+
+        <br/>
+        <label for="meeting">Meeting Date and Time</label>
+        <input type="datetime-local" id="meeting" name="meeting" />
+
+        <br/>
+        <label for="month">Select Month</label>
+        <input type="month" id="month" name="month" />
+
+        <br/>
+        <label for="week" >Select Week</label>
+        <input type="week" id="week" name="week" />
+
+        <br/>
+        <label for="range">Select Range</label>
+        <input type="range" id="range" name="range" min="0" max="100" />
+
+        <br/>
+        <label for="file" >Upload File</label>
+        <input type="file" id="file" name="file" />
+        <br/>
+       <label for="select" >Choose branch</label>
+
+       <select>
+          <option >CSE</option>
+          <option >ME</option>
+          <option>EE</option>
+          <option>IOT</option>
+       </select>
+       <br/>
+        <label for="message" >Feedback</label>
+        <textarea type="text-area" id="message" value="message" > </textarea>
+
+        <br/>
+
+
+    
+     <button type="submit" >Submit</button>
+     <br/>
+     <br/>
+     <button type="reset" >Reset</button>
+
+     </form>
+
+     </center>
+ 
+
+</html>
